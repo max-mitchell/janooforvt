@@ -1,0 +1,12 @@
+/*
+ * Custom CSS that the local copy of Elementor drops because Elementor Pro is unlicensed here.
+ * Values copied from production's database (db.sql.gz, page 3418).
+ */
+
+/* Home page: open letter box, yellow border with a navy outline. */
+.elementor .e-7c0c807-ffc98ce {
+  border: 4px solid #ffd62c;
+  -webkit-box-shadow: 0px 0px 0px 4px #0c272b;
+  -moz-box-shadow: 0px 0px 0px 4px #0c272b;
+  box-shadow: 0px 0px 0px 4px #0c272b;
+}
